@@ -1,0 +1,91 @@
+{
+  "total_alerts": 9,
+  "severity_summary": {
+    "Critical": 1,
+    "High": 7,
+    "Medium": 1
+  },
+  "alerts": [
+    {
+      "event_id": "1102",
+      "severity": "Critical",
+      "threat_type": "Security Audit Log Cleared",
+      "timestamp": "2026-07-12 08:12:55",
+      "username": "administrator",
+      "source_ip": "10.0.0.5",
+      "details": "The Windows Security audit log was cleared."
+    },
+    {
+      "event_id": "4688",
+      "severity": "High",
+      "threat_type": "Suspicious Process Execution",
+      "timestamp": "2026-07-12 08:05:45",
+      "username": "jsmith",
+      "source_ip": "10.0.0.25",
+      "details": "Suspicious process detected: powershell.exe. PowerShell launched with encoded command from WINWORD.EXE."
+    },
+    {
+      "event_id": "4688",
+      "severity": "High",
+      "threat_type": "Suspicious Process Execution",
+      "timestamp": "2026-07-12 08:06:19",
+      "username": "jsmith",
+      "source_ip": "10.0.0.25",
+      "details": "Suspicious process detected: certutil.exe. CertUtil executed with URL cache arguments to retrieve a remote file."
+    },
+    {
+      "event_id": "4720",
+      "severity": "High",
+      "threat_type": "New User Account Created",
+      "timestamp": "2026-07-12 08:07:03",
+      "username": "administrator",
+      "source_ip": "10.0.0.5",
+      "details": "A new local or domain user account was created."
+    },
+    {
+      "event_id": "4732",
+      "severity": "High",
+      "threat_type": "User Added to Local Security Group",
+      "timestamp": "2026-07-12 08:08:17",
+      "username": "administrator",
+      "source_ip": "10.0.0.5",
+      "details": "A user was added to a local security group."
+    },
+    {
+      "event_id": "4688",
+      "severity": "High",
+      "threat_type": "Suspicious Process Execution",
+      "timestamp": "2026-07-12 08:09:04",
+      "username": "temp_admin",
+      "source_ip": "10.0.0.5",
+      "details": "Suspicious process detected: cmd.exe. Command Prompt started with elevated privileges."
+    },
+    {
+      "event_id": "4688",
+      "severity": "High",
+      "threat_type": "Suspicious Process Execution",
+      "timestamp": "2026-07-12 08:17:42",
+      "username": "temp_admin",
+      "source_ip": "10.0.0.5",
+      "details": "Suspicious process detected: rundll32.exe. Rundll32 launched an unsigned DLL from the user's temporary directory."
+    },
+    {
+      "event_id": "4625",
+      "severity": "High",
+      "threat_type": "Possible Brute Force Attack",
+      "timestamp": "2026-07-12 08:02:03",
+      "username": "administrator",
+      "source_ip": "192.168.1.55",
+      "details": "4 failed logins detected for user administrator from 192.168.1.55."
+    },
+    {
+      "event_id": "4672",
+      "severity": "Medium",
+      "threat_type": "Special Privileges Assigned",
+      "timestamp": "2026-07-12 08:03:11",
+      "username": "administrator",
+      "source_ip": "10.0.0.10",
+      "details": "Administrative privileges were assigned during logon."
+    }
+  ]
+}
